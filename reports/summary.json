@@ -1,0 +1,10 @@
+{
+  "model": "Weighted boosting",
+  "threshold": 0.934095255615452,
+  "ap": 0.7812611694806147,
+  "prevalence": 0.0012422226062910474,
+  "saving_interval": [
+    4762.22175,
+    12131.372
+  ]
+}

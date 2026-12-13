@@ -1,0 +1,7 @@
+data/*.csv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+demo.csv
+scores.csv
